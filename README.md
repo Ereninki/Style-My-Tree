@@ -1,7 +1,7 @@
 # Style My Tree
 this is my own 'deco my tree' alternative, Style My Tree you can leave gifts with text around the tree and everbody can see it with the name you entered :)
 
-[Website](https://github.com/Ereninki/Style-My-Tree)
+[Website](https://ereninki.github.io/Style-My-Tree/)
 
 # Pictures from the website
 ![image](https://cdn.hackclub.com/01a2b843-bd43-7654-ab98-f0e013f4f636/resim.png)
