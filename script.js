@@ -105,6 +105,6 @@ formCancel.addEventListener("click", function () {
     writeBox.close();
 });
 
-formCancel.addEventListener("click", function () {
-    writeBox.close();
-});
+closeButton.addEventListener("click", function() {
+    readBox.close();
+})

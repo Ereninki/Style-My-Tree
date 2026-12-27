@@ -17,9 +17,9 @@
                 <h2>Send me a message!</h2>
                 <p>Pick a gift:</p>
                 <div id="picker">
-                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
-                    <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
-                    <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1" class="pixel"></label>
+                    <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2" class="pixel"></label>
+                    <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3" class="pixel"></label>
                 </div>
                 <label for="nameInput">your name</label>
                 <input id="nameInput" type="text" maxlength="30" required>
@@ -27,19 +27,19 @@
                 <textarea id="messageInput" maxlength="200" rows="4" required></textarea> 
                 <p class="note">everyone who visits this page can read your message :]</p>
                 <button type="submit">hang gift on tree :D</button>
-                <button type="button" id="formCancel" class="outline">cancel</button>
+                <button type="button" id="formCancel" class="outline">cancel D:</button>
             </form>
         </dialog>
 
         <dialog id="readBox">
             <img id="readGift" alt="" width="80">
-            <p id="readMessage"></p>
+            <p id="readMessage" class="note"></p>
             <p id="readName" class="note"></p>
             <button id="closeButton" class="outline">close</button>
         </dialog>
 
         <button id="hangButton">leave me a gift!</button>
-        <button id="cancelButton" class="outline" hidden>cancel</button>
+        <button id="cancelButton" style="color: black;" hidden>cancel</button>
 
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>

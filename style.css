@@ -37,13 +37,14 @@ p {
 
 .outline {
     background: transparent;
-    color: white;
+    color: black;
 }
 
 .gift {
     position: absolute;
     width: 10%;
     transform: translate(-50%, -50%);
+    image-rendering: pixelated;
 }
  
 .gift:hover {
@@ -78,4 +79,16 @@ p {
 #picker input:checked + img {
     border-color: green;
     background: #e5f3e9;
+}
+
+.note {
+    color: black;
+}
+
+#readGift {
+    image-rendering: pixelated;
+}
+
+.pixel {
+    image-rendering: pixelated;
 }
